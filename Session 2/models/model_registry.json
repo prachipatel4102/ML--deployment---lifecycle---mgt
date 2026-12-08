@@ -1,0 +1,26 @@
+[
+  {
+    "version": "v1",
+    "file_name": "models/bike_price_v1.joblib",
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "random_state": 42
+    },
+    "test_mae": 4275.5938,
+    "num_training_rows": 1600,
+    "date_saved": "2026-12-08"
+  },
+  {
+    "version": "v2",
+    "file_name": "models/bike_price_v2.joblib",
+    "parameters": {
+      "n_estimators": 200,
+      "max_depth": 12,
+      "random_state": 42
+    },
+    "test_mae": 3547.6647,
+    "num_training_rows": 1600,
+    "date_saved": "2026-12-08"
+  }
+]
